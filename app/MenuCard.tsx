@@ -35,4 +35,3 @@ type Props = { menuItems: MenuItem };
       <AddToTray name={item.name} /> */}
     </div>
   );
-}
