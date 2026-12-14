@@ -14,7 +14,7 @@
     return (
       <div className="grid">
         {items.map((item) => (
-          <MenuCard menuItems={item} />
+          <MenuCard key={item.id} item={item} />
         ))}
       </div>
     );
