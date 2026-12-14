@@ -3,14 +3,23 @@
 // TODO Task 2: replace the <img> below with next/image using fill and sizes
 // "(max-width: 600px) 100vw, 33vw" and alt={item.name}.
 import AddToTray from "./AddToTray";
-import { MenuItem } from "./menu-data";
+import { menuItems } from "./menu-data";
 import Image from "next/image";
 
-type Props = { item: MenuItem };
+export type MenuItem = {
+  id: number;
+  name: string;
+  price: number;
+  image: string;
+  veg: boolean;
+  calories: number;
+};
 
-export default function MenuItem({ item})
+type Props = { menuItems: MenuItem };
 
-export default function MenuCard({ item }) {
+export default function MenuItem({ menuItems })
+
+export default function MenuCard({ menuItems }) {
   return (
     <div className="card">
       <div className="card-image">
