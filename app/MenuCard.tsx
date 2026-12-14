@@ -17,22 +17,22 @@ export type MenuItem = {
 
 type Props = { menuItems: MenuItem };
 
-export default function MenuItem({ menuItems })
+// export default function MenuItem({ menuItems })
 
-export default function MenuCard({ menuItems }) {
+// export default function MenuCard({ menuItems }) {
   return (
     <div className="card">
       <div className="card-image">
         <Image
         src={"/images"}
-        alt={item.name}
+        // alt={item.name}
         fill
         sizes="(max-width: 600px) 100vw, 33vw"
         />
       </div>
-      <h3>{item.name}</h3>
+      {/* <h3>{item.name}</h3>
       <p>Rs. {item.price}</p>
-      <AddToTray name={item.name} />
+      <AddToTray name={item.name} /> */}
     </div>
   );
 }
